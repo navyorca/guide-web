@@ -1,0 +1,150 @@
+<!doctype html>
+<!-- 작성: 삼복 · 261207 · 근거: 06_학과지식\1_학과통합본\AI학과_지식_통합본.md 4-1(AI프롬프트 엔지니어링1 8일차), 4_커리큘럼\커리큘럼_전체.md(Ai에이전트 기초·심화 회차), AIX_모듈개편_정본.md(에이전트 업무자동화 48H), AI에이전트_외부자료_비교_261201.md(쓴다→연결한다→설계한다) -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<style>body::after{content:"";position:fixed;inset:0;z-index:2147483647;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%220%22%20y%3D%22130%22%20font-family%3D%22sans-serif%22%20font-size%3D%2215%22%20fill%3D%22%23F0F8FF%22%20fill-opacity%3D%220.30%22%20transform%3D%22rotate%28-24%20210%20130%29%22%3ESBS%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%20%EA%B0%95%EB%82%A8%20%C2%B7%20%EC%98%A4%EC%98%81%EC%84%A0%20%EB%A9%98%ED%86%A0%20%EC%A0%9C%EA%B3%B5%3C%2Ftext%3E%3C%2Fsvg%3E") 0 0/420px 260px repeat}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 레벨테스트 · SBS AIX 강남본점</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{--ink:#1d2433;--sub:#5b6577;--line:#d6dce6;--accent:#2f5f8f;--soft:#eef3f9;--ok:#2f6f5e;--warn:#a5482b}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:Pretendard,"Malgun Gothic",sans-serif;font-size:19px;line-height:1.6}
+  .wrap{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+  .brand{font-size:14px;color:var(--sub);margin:0}
+  h1{font-size:26px;margin:4px 0 6px;letter-spacing:-0.03em}
+  .lead{color:var(--sub);margin:0 0 20px}
+  .who{display:flex;gap:14px;flex-wrap:wrap;background:var(--soft);padding:12px 16px;border-radius:8px;margin-bottom:24px}
+  .who b{color:var(--accent)}
+  h2{font-size:21px;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:4px;margin:32px 0 12px;display:flex;justify-content:space-between;align-items:baseline}
+  h2 small{font-size:14px;color:var(--sub);font-weight:500}
+  table{width:100%;border-collapse:collapse;font-size:17px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:center}
+  th{background:var(--soft)}
+  td:first-child{text-align:left}
+  .q{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 12px}
+  .q p{margin:0 0 8px;font-weight:600}
+  .q label{display:block;padding:5px 8px;border-radius:6px;cursor:pointer}
+  .q label:hover{background:var(--soft)}
+  .q.right{border-color:var(--ok);background:#f3f9f6}
+  .q.wrong{border-color:var(--warn);background:#fcf5f2}
+  .goals label{display:inline-block;margin:4px 16px 4px 0;cursor:pointer}
+  button{font-family:inherit;font-size:18px;font-weight:700;border:0;border-radius:8px;padding:12px 22px;cursor:pointer}
+  .main{background:var(--accent);color:#fff;width:100%;margin-top:24px}
+  .sub{background:var(--soft);color:var(--ink);margin-top:10px}
+  #result{display:none;margin-top:28px;border:2px solid var(--accent);border-radius:10px;padding:20px}
+  #result h3{margin:0 0 8px;font-size:22px}
+  .bar{display:flex;gap:8px;margin:14px 0}
+  .bar div{flex:1;text-align:center;padding:10px 4px;border-radius:8px;background:#f1f3f6;color:var(--sub);font-weight:600;font-size:15px}
+  .bar div.on{background:var(--accent);color:#fff}
+  .mentor{margin-top:18px;border:2px dashed var(--warn);border-radius:8px;padding:12px 14px;font-size:15px}
+  .mentor h4{margin:0 0 6px;color:var(--warn)}
+  .mentor ul{margin:0;padding-left:18px}
+  @media print{.main,.sub{display:none}#result{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="brand">SBS AIX 강남본점 · 오영선 커리어멘토</p>
+  <h1>AI 활용 레벨테스트</h1>
+  <p class="lead">프롬프트 엔지니어링1 · 에이전트 기초 · 심화 · 사무 자동화 중 어디서 시작할지 정하는 10분 테스트입니다. 모르는 문제는 "잘 모르겠어요"를 골라 주세요.</p>
+
+  <div class="who">
+    <span>이름 <b>김언지님</b></span>
+    <span>관심 <b>클로드 MCP 사무자동화</b></span>
+    <span>목표 <b>제안서·PPT 작성</b></span>
+  </div>
+
+  <h2>1. 써 본 경험 <small>7문항 · 2분</small></h2>
+  <table id="exp">
+    <tr><th>항목</th><th>처음</th><th>조금 써 봄</th><th>업무에 씀</th></tr>
+  </table>
+
+  <h2>2. 프롬프트·AI 도구 <small>6문항 · 3분 · 프롬프트 엔지니어링1 범위</small></h2>
+  <div id="qp"></div>
+
+  <h2>3. 에이전트 이해 <small>9문항 · 5분 · 에이전트 기초·심화·사무 자동화 범위</small></h2>
+  <div id="qa"></div>
+
+  <h2>4. 배우고 싶은 것 <small>여러 개 고르기</small></h2>
+  <div class="goals" id="goals"></div>
+
+  <button class="main" onclick="grade()">결과 보기</button>
+  <div id="result"></div>
+</div>
+
+<script>
+const EXP=["ChatGPT·제미나이 등 AI 채팅","Claude(클로드)","NotebookLM·Perplexity·Gamma","엑셀 함수·피벗","PPT·제안서 작성","명령 프롬프트·PowerShell(검은 창)","노션·구글 드라이브 협업"];
+const QP=[
+ {t:"AI가 사실이 아닌 내용을 그럴듯하게 지어내는 현상을 무엇이라 할까요?",o:["환각(할루시네이션)","과적합","캐시","버퍼링"],a:0},
+ {t:"예시를 하나도 주지 않고 바로 지시하는 방식은?",o:["퓨샷","원샷","제로샷","멀티샷"],a:2},
+ {t:"\"너는 10년 차 B2B 영업 기획자야\"처럼 AI에게 역할을 정해 주는 기법은?",o:["페르소나 지정","마크다운","요약","번역"],a:0},
+ {t:"내가 올린 PDF·문서만 근거로 요약·문제 생성을 해 주는 구글 AI 도구는?",o:["NotebookLM","미드저니","포토샵","줌"],a:0},
+ {t:"자료 조사 내용을 바탕으로 PPT 슬라이드를 자동으로 만들어 주는 도구는?",o:["Gamma","메모장","계산기","카카오맵"],a:0},
+ {t:"나만의 지시문을 저장해 두고 반복해서 쓰는 ChatGPT 맞춤 챗봇은?",o:["GPTs","엑셀 매크로","즐겨찾기","OCR"],a:0}
+];
+const QA=[
+ {t:"내 컴퓨터의 폴더·파일을 AI가 직접 읽고 만들고, 명령까지 실행하게 해 주는 도구는?",o:["Claude Code","크롬 번역 확장","엑셀 매크로 기록기","포토샵 액션"],a:0,lv:"기초"},
+ {t:"MCP의 역할로 맞는 것은?",o:["AI 답변을 번역해 주는 기능","AI를 노션·구글 드라이브 같은 외부 서비스에 연결하는 표준 규격","AI 사용료 결제 방식","이미지 생성 모델 이름"],a:1,lv:"기초"},
+ {t:"프로젝트 폴더에 CLAUDE.md 파일을 두는 이유는?",o:["백업용 사본","AI가 작업 때마다 먼저 읽는 지침·기억 파일","바이러스 검사 기록","폴더 이름표"],a:1,lv:"기초"},
+ {t:"AI에게 일을 시킬 때 가장 좋은 지시는?",o:["제안서 써 줘","좋게 정리해 줘","'고객사_자료' 폴더를 읽고, 우리 회사 양식으로 10장짜리 제안서 PPT 초안을 만들어 줘","빨리 해 줘"],a:2,lv:"기초"},
+ {t:"큰 일을 여러 조각으로 나눠 동시에 맡기는 보조 에이전트를 무엇이라 부를까요?",o:["서브 에이전트(Sub Agent)","팝업","플러그인 스토어","단축키"],a:0,lv:"심화"},
+ {t:"'파일을 저장하면 자동으로 맞춤법을 검사'처럼, 정해진 순간에 저절로 돌아가게 거는 규칙은?",o:["Hooks(훅)","필터","즐겨찾기","레이어"],a:0,lv:"심화"},
+ {t:"API에 대한 설명으로 맞는 것은?",o:["화면 디자인 도구","프로그램끼리 데이터를 주고받는 창구","인터넷 속도 단위","파일 압축 방식"],a:1,lv:"심화"},
+ {t:"업무 자동화를 설계하는 기본 순서는?",o:["출력 → 수집 → 가공","수집 → 가공 → 출력","가공 → 출력 → 수집","순서 상관없음"],a:1,lv:"사무 자동화"},
+ {t:"매번 결과가 똑같아야 하는 계산·정리는 어떻게 맡기는 게 좋을까요?",o:["매번 AI에게 새로 물어본다","규칙(스크립트)으로 고정하고, 분류·문장 쓰기 같은 판단에만 AI를 쓴다","사람이 손으로 한다","아무 AI나 여러 개 돌려 본다"],a:1,lv:"사무 자동화"}
+];
+const GOALS=["제안서·PPT 자동 작성","엑셀·워드 보고서 자동화","메일·일정 자동화","노션·드라이브 연결","자료 조사·요약","AI 자격증(AI POT)"];
+const UNK="잘 모르겠어요";
+
+const expT=document.getElementById("exp");
+EXP.forEach((n,i)=>{expT.insertAdjacentHTML("beforeend",`<tr><td>${n}</td>${[0,1,2].map(v=>`<td><input type="radio" name="e${i}" value="${v}" ${v===0?"checked":""}></td>`).join("")}</tr>`)});
+function draw(list,id,p){document.getElementById(id).innerHTML=list.map((q,i)=>`<div class="q" id="${p}${i}"><p>${i+1}. ${q.t}</p>${q.o.concat(UNK).map((o,j)=>`<label><input type="radio" name="${p}${i}" value="${j}"> ${o}</label>`).join("")}</div>`).join("")}
+draw(QP,"qp","p");draw(QA,"qa","a");
+document.getElementById("goals").innerHTML=GOALS.map((g,i)=>`<label><input type="checkbox" value="${i}" ${i===0?"checked":""}> ${g}</label>`).join("");
+
+function pick(n){const r=document.querySelector(`input[name="${n}"]:checked`);return r?+r.value:-1}
+function mark(list,p){let s=0,by={};list.forEach((q,i)=>{const ok=pick(p+i)===q.a;if(ok)s++;if(q.lv){by[q.lv]=(by[q.lv]||0)+(ok?1:0)}document.getElementById(p+i).className="q "+(ok?"right":"wrong")});return{s,by}}
+
+function grade(){
+  const exp=EXP.reduce((t,_,i)=>t+pick("e"+i),0);   // 0~14
+  const P=mark(QP,"p"), A=mark(QA,"a");              // 0~6, 0~9
+  const g=[...document.querySelectorAll("#goals input:checked")].map(x=>+x.value);
+  const score=P.s+A.s+Math.round(exp/2);             // 0~22
+  // 단계: 0 프엔1 · 1 에이전트 기초 · 2 심화 · 3 사무 자동화
+  let lv=0;
+  if(P.s>=4 && score>=9) lv=1;
+  if(lv===1 && score>=14 && (A.by["심화"]||0)>=2) lv=2;
+  if(lv===2 && score>=18 && (A.by["사무 자동화"]||0)>=2) lv=3;
+  const names=["프롬프트 엔지니어링1","에이전트 기초","에이전트 심화","사무 자동화"];
+  const what=[
+    "ChatGPT 퍼스널 설정·환각, NotebookLM 자료 정리, Perplexity·Gamma·Canva로 PPT 제작, GPTs 챗봇, 사무 업무 자동화(요약·이메일·브리핑), 프롬프트 이론까지 'AI를 제대로 쓰는' 단계입니다.",
+    "Claude Code 설치부터 메모리·세션, 서브 에이전트·훅, MCP·노션 연결, 스킬까지 '내 에이전트를 세팅해서 쓰는' 단계입니다.",
+    "외부 API, 엑셀·워드 자동화, 웹 자동화·메일, 업무 흐름 자동화까지 '도구를 연결해 실제로 돌리는' 단계입니다.",
+    "수집 → 가공 → 출력 구조로 '내 업무에 맞는 자동화·미니 앱을 설계하는' 단계입니다."
+  ][lv];
+  const ppt = g.includes(0) ? (lv===0
+    ? "희망하신 <b>제안서·PPT 작성</b>은 프롬프트 엔지니어링1의 자료 조사 → PPT 제작 실습에서 먼저 다루고, 에이전트 과정에서 내 양식으로 자동 작성하는 단계로 이어집니다."
+    : "희망하신 <b>제안서·PPT 작성</b>은 지금 단계에서 내 회사 양식으로 자동 작성하는 실습 과제로 다룰 수 있습니다.") : "";
+  const r=document.getElementById("result");
+  r.style.display="block";
+  r.innerHTML=`
+   <h3>추천 시작 단계: ${names[lv]}</h3>
+   <div class="bar">${names.map((n,i)=>`<div class="${i===lv?"on":""}">${n}</div>`).join("")}</div>
+   <p>${what}</p>
+   ${ppt?`<p>${ppt}</p>`:""}
+   <p style="color:var(--sub);font-size:16px">최종 단계와 시간표는 상담에서 멘토와 함께 정합니다.</p>
+   <div class="mentor"><h4>멘토 확인용</h4><ul>
+     <li>경험 ${exp}/14 · 프롬프트 ${P.s}/6 · 에이전트 ${A.s}/9 (기초 ${A.by["기초"]||0}/4 · 심화 ${A.by["심화"]||0}/3 · 사무 자동화 ${A.by["사무 자동화"]||0}/2)</li>
+     <li>판정 점수 ${score}/22 → 프롬프트 4↑+9점↑ = 기초 / 14↑+심화 2문항 = 심화 / 18↑+사무 자동화 2문항 = 사무 자동화 / 그 외 프롬프트 엔지니어링1</li>
+     <li>희망: ${g.map(i=>GOALS[i]).join(", ")||"선택 없음"}</li>
+   </ul></div>
+   <button class="sub" onclick="window.print()">인쇄·PDF 저장</button>`;
+  r.scrollIntoView({behavior:"smooth"});
+}
+</script>
+</body>
+</html>
