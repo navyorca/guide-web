@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<style>body::after{content:"";position:fixed;inset:0;z-index:2147483647;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%220%22%20y%3D%22130%22%20font-family%3D%22sans-serif%22%20font-size%3D%2215%22%20fill%3D%22%23F0F8FF%22%20fill-opacity%3D%220.30%22%20transform%3D%22rotate%28-24%20210%20130%29%22%3ESBS%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%20%EA%B0%95%EB%82%A8%20%C2%B7%20%EC%98%A4%EC%98%81%EC%84%A0%20%EB%A9%98%ED%86%A0%20%EC%A0%9C%EA%B3%B5%3C%2Ftext%3E%3C%2Fsvg%3E") 0 0/420px 260px repeat}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서○○ 님 맞춤 AI 학습 안내</title>
+<!-- 작성: 삼복 261218 · 서○○(4296) 상담 후 발송용. 근거: 우체통 상담 메모, 서○○님견적서.xlsx, 인트라넷 원서 184228(과목 4·잔액 1,340,000), kegone_classes_latest.js(12-18 수집), AI기초_커리큘럼_NAS정리.md, AI에이전트_기초심화_상담자료.html. 과목별 정가 줄 없음, 총액·할인만 (삼복) -->
+<style>
+  body{margin:0;background:#fff;color:#111;font-family:"Pretendard","Malgun Gothic",sans-serif;font-size:19px;line-height:1.6}
+  main{max-width:880px;margin:0 auto;padding:24px 18px 56px}
+  .hello{border-top:3px solid #1d4ed8;padding:16px 0 4px}
+  .hello p{margin:6px 0}
+  h1{font-size:26px;margin:4px 0 6px;line-height:1.35}
+  .sub{color:#555;font-size:16px;margin:0 0 12px}
+  h2{font-size:22px;margin:32px 0 12px;padding-bottom:6px;border-bottom:2px solid #111}
+  h3{font-size:19px;margin:20px 0 6px}
+  .key{color:#1d4ed8;font-weight:700}
+  .top{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-top:2px solid #111;border-bottom:1px solid #bbb;padding:12px 0;margin:16px 0}
+  .top b{display:block;font-size:14px;color:#1d4ed8}
+  .top span{font-size:18px;font-weight:600}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;font-size:16px}
+  .steps div{border-top:4px solid #1d4ed8;padding-top:8px}
+  .steps b{display:block;font-size:18px}
+  .steps em{display:block;font-style:normal;color:#555;font-size:14px}
+  ul{margin:6px 0;padding-left:22px}
+  li{margin:4px 0}
+  ol.day{margin:0;padding-left:0;list-style:none;border-top:1px solid #ccc}
+  ol.day li{display:grid;grid-template-columns:72px 1fr;gap:8px;margin:0;padding:9px 0;border-bottom:1px solid #ddd;font-size:16px}
+  ol.day li b{color:#1d4ed8;font-size:16px}
+  .goal{font-size:16px;color:#333;margin:4px 0 10px}
+  .out{font-size:16px;color:#555;margin:8px 0 0}
+  .why{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .why div{border-top:2px solid #111;padding-top:8px}
+  .why b{display:block;font-size:18px;margin-bottom:2px}
+  .why span{font-size:16px;color:#333}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  th,td{border-bottom:1px solid #ccc;padding:9px 6px;text-align:left;vertical-align:top}
+  th{background:#f3f4f6;font-size:14px}
+  td.r,th.r{text-align:right;white-space:nowrap}
+  tr.total td{border-top:2px solid #111;font-weight:700}
+  tr.pay td{border-top:2px solid #111;font-weight:700;font-size:19px;color:#1d4ed8}
+  .note{color:#555;font-size:16px;margin:8px 0}
+  .acct{border-top:2px solid #111;border-bottom:1px solid #bbb;padding:12px 0;margin:12px 0}
+  .acct b{display:block;font-size:20px;color:#1d4ed8}
+  .tabs input{position:absolute;opacity:0;pointer-events:none}
+  .tabbar{display:flex;gap:4px;border-bottom:2px solid #111;margin:24px 0 0;position:sticky;top:0;background:#fff;z-index:2}
+  .tabbar label{flex:1;text-align:center;padding:11px 6px;font-size:18px;color:#555;cursor:pointer;border:1px solid #bbb;border-bottom:0;background:#f3f4f6}
+  .panel{display:none}
+  #t1:checked~.tabbar label[for=t1],#t2:checked~.tabbar label[for=t2],#t3:checked~.tabbar label[for=t3],#t4:checked~.tabbar label[for=t4]{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+  #t1:checked~#p1,#t2:checked~#p2,#t3:checked~#p3,#t4:checked~#p4{display:block}
+  .foot{color:#555;font-size:14px;margin-top:32px;border-top:1px solid #ccc;padding-top:10px}
+  a{color:#1d4ed8}
+  @media(max-width:700px){.top,.steps,.why{grid-template-columns:1fr}.tabbar label{font-size:16px;padding:10px 2px}ol.day li{grid-template-columns:60px 1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<div class="hello">
+  <p><b>서○○ 님, 오늘 상담받으시느라 고생하셨습니다.</b></p>
+  <p>상담에서 말씀 나눈 내용을 한 장에 정리해 드립니다. 천천히 보시고 궁금하신 점은 편하게 연락 주세요.</p>
+</div>
+
+<h1>ChatGPT부터 클로드 에이전트까지,<br><span class="key">AI를 제대로 쓰는 사람</span>이 되는 4단계</h1>
+<p class="sub">서○○ 님 맞춤 학습 안내 · 2026-12-18 · SBS AIX 강남본점 오영선 커리어멘토</p>
+
+<div class="top">
+  <div><b>서○○ 님 목표</b><span>AI를 업무·공부에 바로 쓰는 실력</span></div>
+  <div><b>배우는 방식</b><span>컴퓨터 활용은 빠르게, AI는 복습하며 제대로</span></div>
+  <div><b>마칠 때 남는 것</b><span>내 PC에서 돌아가는 AI 자동화</span></div>
+</div>
+
+<div class="tabs">
+<input type="radio" name="tab" id="t1" checked>
+<input type="radio" name="tab" id="t2">
+<input type="radio" name="tab" id="t3">
+<input type="radio" name="tab" id="t4">
+<div class="tabbar">
+  <label for="t1">맞춤 계획</label>
+  <label for="t2">커리큘럼</label>
+  <label for="t3">왜 SBS</label>
+  <label for="t4">견적·등록</label>
+</div>
+
+<!-- 1. 맞춤 계획 -->
+<section class="panel" id="p1">
+<h2>상담에서 정한 방향</h2>
+<ul>
+  <li><b>기초적인 컴퓨터 활용은 빠르게</b> → 프롬프트 엔지니어링 1에서 문서·PPT·자료 정리를 AI로 한 번에 익힙니다.</li>
+  <li><b>AI는 복습하면서 쭉 제대로</b> → 4과목을 순서대로 이어 듣고, 인강 프리패스 3년권으로 언제든 다시 봅니다.</li>
+</ul>
+
+<h2>4단계 학습 순서</h2>
+<div class="steps">
+  <div><b>1단계</b>프롬프트 엔지니어링 1<em>AI 업무 활용 · 자격증 기초</em></div>
+  <div><b>2단계</b>프롬프트 엔지니어링 2<em>이미지·영상·음악 AI 창작</em></div>
+  <div><b>3단계</b>AI에이전트 1<em>클로드 코드 설치·다루기</em></div>
+  <div><b>4단계</b>AI에이전트 2<em>내 업무 자동화 완성</em></div>
+</div>
+<p class="note">과목마다 회당 2시간 × 8회(16시간), 총 64시간입니다. 1·2단계로 AI와 친해진 뒤 3·4단계에서 일을 맡기는 AI로 넘어가는 순서라 처음 배우셔도 따라오기 쉽습니다.</p>
+
+<h2>이 순서를 추천드리는 이유</h2>
+<ul>
+  <li><b>ChatGPT만 쓰는 단계 → 클로드에게 일을 맡기는 단계</b>까지 한 흐름으로 이어집니다.</li>
+  <li>에이전트 과정은 기초 수료를 권장하므로, 프롬프트 과목이 자연스러운 준비 단계가 됩니다.</li>
+  <li>4과목을 함께 등록하셔서 <span class="key">할인 4종(총 650,000원)</span>이 적용됩니다.</li>
+</ul>
+</section>
+
+<!-- 2. 커리큘럼 -->
+<section class="panel" id="p2">
+<h2>1단계 · AI 프롬프트 엔지니어링 1</h2>
+<p class="goal">ChatGPT 업무 활용 · 다양한 AI를 제대로 쓰는 법과 AI 자격증 기본 대비</p>
+<ol class="day">
+  <li><b>1일차</b><span>OT · ChatGPT 퍼스널 설정, 환각 현상(이유와 극복법)</span></li>
+  <li><b>2일차</b><span>NotebookLM으로 자료 정리 · 인포그래픽·보고서·PPT</span></li>
+  <li><b>3일차</b><span>Perplexity·ChatGPT로 자료 조사, Gamma AI·Canva로 PPT 제작</span></li>
+  <li><b>4일차</b><span>GPTs로 나만의 챗봇 만들기(이미지, 엑셀 함수)</span></li>
+  <li><b>5일차</b><span>파일 관리·사무 자동화, Codex로 코딩 게임 제작</span></li>
+  <li><b>6일차</b><span>회의록 자동 요약, AI 이메일 비서, 업무 브리핑</span></li>
+  <li><b>7일차</b><span>자격증 이론 · 제로샷·원샷·퓨샷, 후카츠 기법, 페르소나, 마크다운</span></li>
+  <li><b>8일차</b><span>NotebookLM으로 기출문제 만들어 풀기</span></li>
+</ol>
+<p class="out">만드는 것: 인포그래픽·보고서·PPT, 나만의 챗봇, 코딩 게임, 요약·이메일 문서, 기출문제지</p>
+
+<h2>2단계 · AI 프롬프트 엔지니어링 2</h2>
+<p class="goal">그림을 못 그려도 캐릭터·포스터·카드뉴스·영상·음악까지 AI로 만드는 창작 과정</p>
+<ol class="day">
+  <li><b>1일차</b><span>OT · 저작권 설명, 캐릭터 프로필 카드</span></li>
+  <li><b>2일차</b><span>ChatGPT로 캐릭터·에피소드 제작(인스타툰)</span></li>
+  <li><b>3일차</b><span>애니 포스터·스토리보드(영화 포스터)</span></li>
+  <li><b>4일차</b><span>미드저니 1 · 화면 구성, 설정, 이미지 제작, 업스케일, 키워드</span></li>
+  <li><b>5일차</b><span>미드저니 2 · 무드보드, 파라미터, 스타일·옴니 레퍼런스</span></li>
+  <li><b>6일차</b><span>미드저니 3 · 영상 만들기, 나노바나나로 캐릭터 일관성 유지</span></li>
+  <li><b>7일차</b><span>미드저니 4 · 미드저니+ChatGPT+나노바나나로 카드 디자인, 질감 타이포</span></li>
+  <li><b>8일차</b><span>멀티모달 · 이미지·영상·음성·음악(Flow, Suno)</span></li>
+</ol>
+<p class="out">만드는 것: 인스타툰, 영화 포스터·스토리보드, 미드저니 이미지·영상, 카드 디자인, 영상·음악</p>
+
+<h2>3단계 · AI에이전트 1 (기초)</h2>
+<p class="goal">답을 받는 AI에서 <b>일을 맡기는 AI</b>로 · 클로드 코드를 내 PC에 설치하고 다룰 줄 아는 상태까지</p>
+<ol class="day">
+  <li><b>1회</b><span>AI에이전트 이해와 환경 구축 · Codex·클로드 코드·Antigravity 3종 설치 후 같은 질문으로 비교</span></li>
+  <li><b>2회</b><span>기억 부여와 파일·폴더 제어 · 말로 지시해 파일 정리</span></li>
+  <li><b>3회</b><span>환경 설정과 기본 명령어 · 보안 설정, 승인 방식, 웹 검색·할 일 관리</span></li>
+  <li><b>4회</b><span>세션 관리와 작업 나누기 · 긴 작업 이어 가기, 오래 걸리는 일 따로 실행</span></li>
+  <li><b>5회</b><span>작업 분담과 자동 실행 · 여러 역할로 나눠 맡기기</span></li>
+  <li><b>6회</b><span>외부 서비스 연동(MCP) · 업무 서비스와 에이전트 연결</span></li>
+  <li><b>7회</b><span>반복 작업을 기능으로 굳히기 · 자주 하는 일을 하나의 기능으로</span></li>
+  <li><b>8회</b><span>데스크톱 환경 활용 · 창 형태로 쓰는 법과 비교</span></li>
+</ol>
+<p class="out">남는 것: 내 PC에서 돌아가는 에이전트 환경</p>
+
+<h2>4단계 · AI에이전트 2 (심화)</h2>
+<p class="goal">기능을 더 배우는 시간이 아니라, <b>내 일을 가져와 자동으로 도는 상태</b>로 만드는 시간</p>
+<ol class="day">
+  <li><b>1회</b><span>문서 자동 작성 · 엑셀·워드·파워포인트를 지시만으로</span></li>
+  <li><b>2회</b><span>웹 브라우저 자동화 · 이동·클릭·입력을 맡기고 자료를 파일로 저장</span></li>
+  <li><b>3회</b><span>구글 문서·메일 자동화 · 시트·문서 연동 후 메일 발송까지</span></li>
+  <li><b>4회</b><span>외부 서비스 결합 · 검색·음성 기능을 하나의 흐름으로</span></li>
+  <li><b>5회</b><span>업무 데이터베이스 연결 · 협업 도구 데이터를 직접 읽고 쓰기</span></li>
+  <li><b>6회</b><span>메모 자동 분류 · 쌓인 메모를 규칙대로 정리</span></li>
+  <li><b>7회</b><span>업무 관리 에이전트 · 진행 단계별 분류와 다음 행동 제안</span></li>
+  <li><b>8회</b><span>나만의 에이전트 설계 · 내 업무에 맞는 시스템 직접 설계·점검</span></li>
+</ol>
+<p class="out">남는 것: 실제로 동작하는 자동화 1식과 나만의 에이전트 설계</p>
+
+<h3>수업에서 만들어 보는 자동화 예시</h3>
+<ul>
+  <li>엑셀 파일 → 차트가 들어간 보고서</li>
+  <li>주제 한 줄 → 카드뉴스</li>
+  <li>발표 주제 → 슬라이드까지 한 번에</li>
+  <li>관심 주제 → 매일 뉴스 요약</li>
+  <li>찾을 조건 → 웹 자료를 표로 정리</li>
+</ul>
+
+<h3>겨울방학 에이전트반 일정 (월~금, 06층)</h3>
+<table>
+  <tr><th>과목</th><th>기간</th><th>시간</th></tr>
+  <tr><td>AI에이전트 1</td><td>2027-01-13 ~ 01-22</td><td>14:00~16:00</td></tr>
+  <tr><td>AI에이전트 2</td><td>2027-01-25 ~ 02-03</td><td>14:00~16:00</td></tr>
+  <tr><td>AI에이전트 1</td><td>2027-01-27 ~ 02-05</td><td>11:30~13:30</td></tr>
+  <tr><td>AI에이전트 2</td><td>2027-02-10 ~ 02-19</td><td>11:30~13:30</td></tr>
+</table>
+<p class="note">2026-12-18 기준이며 반마다 정원이 있어 먼저 등록하신 순서로 자리가 정해집니다. 프롬프트 엔지니어링 1·2 일정은 등록 확정 뒤 서○○ 님 시간에 맞춰 바로 안내드립니다.</p>
+</section>
+
+<!-- 3. 왜 SBS -->
+<section class="panel" id="p3">
+<h2>SBS아카데미에서 배우셔야 하는 이유</h2>
+<div class="why">
+  <div><b>순서가 설계된 4단계</b><span>ChatGPT 활용 → AI 창작 → 클로드 에이전트 → 업무 자동화까지 끊기지 않고 이어집니다.</span></div>
+  <div><b>최신 도구를 직접 설치·실습</b><span>Codex·클로드 코드·Antigravity를 1회차에 모두 설치해 비교하고, 내 PC에 환경이 남습니다.</span></div>
+  <div><b>코딩 몰라도 시작</b><span>설치와 설정부터 함께 진행합니다. 컴퓨터를 쓸 수 있으면 충분합니다.</span></div>
+  <div><b>3년 동안 복습</b><span>인강 프리패스 3년권으로 전 계열사 인강을 시청할 수 있어 "복습하며 제대로" 목표에 맞습니다.</span></div>
+  <div><b>대면·비대면 동시 진행</b><span>에이전트 과정은 강의실과 온라인을 함께 운영해 일정이 생겨도 수업을 이어 갈 수 있습니다.</span></div>
+  <div><b>담당 멘토 1:1 관리</b><span>등록부터 수료까지 오영선 커리어멘토가 시간표·진도·다음 과정을 함께 챙깁니다.</span></div>
+  <div><b>결과물이 남는 수업</b><span>보고서·PPT·챗봇·카드뉴스·자동화까지 매 과목 직접 만든 작업물이 남습니다.</span></div>
+  <div><b>AI 자격증 기본 대비</b><span>프롬프트 1 마지막 시간에 자격증 이론과 기출문제 풀이까지 다룹니다.</span></div>
+</div>
+<p class="note">수강생 작품 모음: <a href="https://navyorca.github.io/guide-web/g/8658075b.html#works" target="_blank" rel="noopener">작품 보러 가기</a></p>
+</section>
+
+<!-- 4. 견적·등록 -->
+<section class="panel" id="p4">
+<h2>견적 <span style="font-weight:400;font-size:16px;color:#555">견적일 2026-12-18</span></h2>
+<table>
+  <tr><th>과목</th><th>구성</th></tr>
+  <tr><td>AI 프롬프트 엔지니어링 1·2</td><td>AI 기초·ChatGPT, 미드저니, 나노바나나 · 2과목</td></tr>
+  <tr><td>AI에이전트 1·2</td><td>클로드 코드 기초, MCP 연동·자동화 · 2과목</td></tr>
+</table>
+
+<h3>할인 적용</h3>
+<table>
+  <tr><th>내역</th><th class="r">할인</th></tr>
+  <tr><td>원수강료 합계(4과목)</td><td class="r">2,000,000원</td></tr>
+  <tr><td>수능생 할인지원 15%</td><td class="r">−300,000원</td></tr>
+  <tr><td>인강 패키지 할인 10%</td><td class="r">−200,000원</td></tr>
+  <tr><td>당일 등록 5%</td><td class="r">−100,000원</td></tr>
+  <tr><td>네이버 포토리뷰</td><td class="r">−50,000원</td></tr>
+  <tr class="total"><td>총 할인(32.5%)</td><td class="r">−650,000원</td></tr>
+  <tr class="total"><td>수강료</td><td class="r">1,350,000원</td></tr>
+  <tr><td>가등록 납부 완료</td><td class="r">−10,000원</td></tr>
+  <tr><td>인강 프리패스 3년권</td><td class="r">+390,000원</td></tr>
+  <tr class="pay"><td>최종 납부 금액</td><td class="r">1,730,000원</td></tr>
+</table>
+<p class="note">할인은 등록 확정 시점 기준으로 적용됩니다. 중도 퇴원 시 환불은 할인이 적용되지 않은 원수강료 기준으로 공제됩니다.</p>
+
+<h2>등록 방법</h2>
+<div class="acct">
+  <b>기업은행 064-077190-01-051</b>
+  <span>예금주 (주)에스씨에이아카데미</span>
+</div>
+<ul>
+  <li>입금 후 오영선 커리어멘토에게 카톡 주시면 바로 확인하고 반 배정까지 진행해 드립니다.</li>
+  <li>카드 결제는 방문 또는 전화로 안내드립니다. 문의 02-3482-9078</li>
+  <li>등록 사항 변경(취소·연기·과목 변경)은 개강 3일 전까지 가능합니다.</li>
+  <li>출석률 80% 이상이면 수료증과 취업 지원을 받으실 수 있습니다.</li>
+</ul>
+</section>
+</div>
+
+<p class="foot">SBS아카데미컴퓨터AIX학원 강남지점 · 서초대로 77길 3 · 02-3482-9078 · 담당 오영선 커리어멘토</p>
+</main>
+</body>
+</html>
